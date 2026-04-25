@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+
+# Pliki generowane po uruchomieniu programu
+kraje_swiata.db
+populacja_regionow.png
